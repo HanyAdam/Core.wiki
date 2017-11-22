@@ -1,3 +1,3 @@
-This is sample console application to test git commands.
+This is sample console application to try git commands.
 
 
